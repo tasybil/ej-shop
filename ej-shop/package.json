@@ -1,0 +1,12 @@
+{
+  "name": "ej-shop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev --port 8788 --ip 127.0.0.1 --persist-to ../ej-scanner-cloudflare/.wrangler/state",
+    "deploy": "wrangler pages deploy --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
+}
