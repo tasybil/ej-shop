@@ -1,0 +1,9 @@
+﻿# Jangan naikkan ke GitHub
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+KOD-PERSEDIAAN.txt
+*.log
