@@ -1,0 +1,14 @@
+{
+  "name": "ej-scanner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev --port 8787 --ip 127.0.0.1",
+    "db:local": "wrangler d1 migrations apply ej-scanner --local",
+    "db:remote": "wrangler d1 migrations apply ej-scanner --remote",
+    "deploy": "wrangler pages deploy --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
+}

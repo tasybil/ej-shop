@@ -1,0 +1,20 @@
+{
+  // EJ Scanner di Cloudflare Pages (alamat *.pages.dev):
+  // folder public = aplikasi, functions/api = server, D1 = data, R2 = gambar produk.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ej-scanner",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ej-scanner",
+      // deploy.ps1 menukar nilai ini kepada ID sebenar selepas pangkalan data dicipta.
+      "database_id": "4780e5d1-f78d-4b7a-a3c2-9489819d6bed",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    { "binding": "PHOTOS", "bucket_name": "ej-scanner-photos" }
+  ]
+}
