@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>EJ Shop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="EJ Shop: barang pilihan dengan harga berpatutan. Pesan terus melalui WhatsApp, ambil sendiri atau pos.">
+<meta name="theme-color" content="#5b47d9">
+<meta property="og:title" content="EJ Shop">
+<meta property="og:description" content="Barang pilihan, harga berpatutan. Pesan terus melalui WhatsApp.">
+<meta property="og:image" content="/icons/icon-512.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#view">Terus ke kandungan</a>
+<header id="top">
+  <a class="logo" href="/"><span>EJ</span>Shop</a>
+  <nav class="links" aria-label="Menu atas">
+    <a href="/" data-nav="home">Utama</a><a href="/kedai" data-nav="shop">Kedai</a><a href="/kategori" data-nav="cats">Kategori</a>
+  </nav>
+  <form class="search" id="topfind" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14M16.200 16.200 21 21"/></svg><input name="q" type="search" placeholder="Cari produk" aria-label="Cari produk"></form>
+  <div class="tools">
+    <a class="icon mob" href="/kedai?cari=1" aria-label="Cari produk"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14M16.200 16.200 21 21"/></svg></a>
+    <a class="icon desk" data-wa href="/" target="_blank" rel="noopener" aria-label="WhatsApp kedai" hidden><svg viewBox="0 0 24 24"><path d="M4 20l1.300-3.900A8 8 0 1 1 8 19zM9 9.500c0 3 2.500 5.500 5.500 5.500l1.500-1.500-2-1-1 1c-1 0-2-1-2-2l1-1-1-2z"/></svg></a>
+    <a class="icon" href="/troli" aria-label="Troli"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.400 11.200a2 2 0 0 0 2 1.600h7.800a2 2 0 0 0 2-1.500L21 8H6.200M10 21h.01M17 21h.01"/></svg><b class="count" hidden></b></a>
+  </div>
+</header>
+<main id="view"><p class="note">Memuatkan…</p></main>
+<footer id="foot"><div>
+  <div><a class="logo" href="/"><span>EJ</span>Shop</a><p>Pilih barang di sini, sahkan pesanan dalam WhatsApp. Ambil sendiri atau pos.</p><p id="visit" hidden></p></div>
+  <nav aria-label="Pautan kaki"><a href="/kedai">Semua produk</a><a href="/kategori">Kategori</a><a href="/#cara">Cara pesan</a><a href="/app">Pasang di telefon</a><a data-wa href="/" target="_blank" rel="noopener" hidden>WhatsApp kami</a></nav>
+</div></footer>
+<nav id="nav" aria-label="Menu utama">
+  <a href="/" data-nav="home"><svg viewBox="0 0 24 24"><path d="M3 10.500 12 3l9 7.500V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Utama</a>
+  <a href="/kedai" data-nav="shop"><svg viewBox="0 0 24 24"><path d="M4 9h16l-1 11H5zM8 9V7a4 4 0 0 1 8 0v2"/></svg>Kedai</a>
+  <a href="/kategori" data-nav="cats"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Kategori</a>
+  <a href="/troli" data-nav="cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.400 11.200a2 2 0 0 0 2 1.600h7.800a2 2 0 0 0 2-1.500L21 8H6.200M10 21h.01M17 21h.01"/></svg>Troli<b class="count" hidden></b></a>
+  <a class="wa" data-wa href="/" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24"><path d="M4 20l1.300-3.900A8 8 0 1 1 8 19zM9 9.500c0 3 2.500 5.500 5.500 5.500l1.500-1.500-2-1-1 1c-1 0-2-1-2-2l1-1-1-2z"/></svg>WhatsApp</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Laman ini memerlukan JavaScript.</noscript>
+</body>
+</html>
